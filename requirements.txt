@@ -1,0 +1,8 @@
+# Pinned to the versions the test suite was verified against.
+Django==5.2.20
+djangorestframework==3.18.3
+psycopg[binary]==3.3.10
+gunicorn==27.0.1
+pytest==9.2.0
+pytest-django==4.14.0
+freezegun==1.5.5
