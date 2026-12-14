@@ -10,8 +10,8 @@ pay for the next minute. Everything runs in **Docker** (PostgreSQL 16 + Django 5
 ## Quick start (Docker only, no local Python needed)
 
 ```bash
-git clone https://github.com/Prakashuniyal02/Django-Backend-Developer-AstroKarma.git
-cd Django-Backend-Developer-AstroKarma
+git clone https://github.com/Prakashuniyal02/Django-Backend-Developer-AstroKarma-new.git
+cd Django-Backend-Developer-AstroKarma-new
 docker compose up -d --build web        # API on http://localhost:8010 (migrations run automatically)
 ```
 
